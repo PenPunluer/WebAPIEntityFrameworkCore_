@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: webapientityframeworkcore
+    env: dotnet
+    buildCommand: dotnet publish -c Release -o out
+    startCommand: dotnet out/WebAPIEntityFrameworkCore.dll
+    plan: free

@@ -1,0 +1,6 @@
+@WebAPIEntityFrameworkCore_HostAddress = http://localhost:5261
+
+GET {{WebAPIEntityFrameworkCore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
